@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Royal Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>ROYAL HOTEL</h2>
+        <span>سامانه مدیریت رزرو</span>
+    </header>
+
+    <section class="hero">
+        <p>ROYAL HOTEL & RESORT</p>
+        <h1>اقامتی متفاوت، تجربه‌ای ماندگار</h1>
+        <p>مدیریت آسان رزرو اتاق‌های هتل</p>
+    </section>
+
+    <main class="container">
+
+        <div class="panel">
+
+            <h2>اطلاعات رزرو</h2>
+            <p class="description">
+                مشخصات مسافر و اتاق را وارد کنید.
+            </p>
+
+            <div class="fields">
+
+                <div>
+                    <label>نام مسافر</label>
+                    <input id="guest" placeholder="نام و نام خانوادگی">
+                </div>
+
+                <div>
+                    <label>نوع اتاق</label>
+                    <select id="room">
+                        <option value="single">اتاق یک نفره</option>
+                        <option value="double">اتاق دو نفره</option>
+                        <option value="vip">سوئیت VIP</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>تعداد شب اقامت</label>
+                    <input id="nights" type="number" min="1">
+                </div>
+
+                <div>
+                    <label>شناسه رزرو</label>
+                    <input id="bookingId" type="number">
+                </div>
+
+                <div>
+                    <label>وضعیت رزرو</label>
+                    <select id="status">
+                        <option value="pending">در انتظار تایید</option>
+                        <option value="confirmed">تایید شده</option>
+                        <option value="cancelled">لغو شده</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="buttons">
+                <button id="getBtn">مشاهده رزروها</button>
+                <button id="postBtn">ثبت رزرو جدید</button>
+                <button id="patchBtn">تغییر وضعیت</button>
+                <button id="putBtn">ویرایش رزرو</button>
+                <button id="deleteBtn">حذف رزرو</button>
+            </div>
+
+            <p id="message"></p>
+
+        </div>
+
+        <div class="panel">
+            <h2>لیست رزروها</h2>
+            <div id="bookingList"></div>
+        </div>
+
+    </main>
+
+    <footer>ROYAL HOTEL © 2026</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

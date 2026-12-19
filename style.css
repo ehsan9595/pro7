@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background: #f5f4f0;
+    color: #172536;
+}
+
+header {
+    background: #142536;
+    color: #d4b478;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(10, 25, 40, 0.65),
+        rgba(10, 25, 40, 0.65)
+    ), url("hotel.jpg");
+
+    background-size: cover;
+    background-position: center;
+    padding: 85px 20px;
+    text-align: center;
+    color: white;
+}
+.hero h1 {
+    font-size: 32px;
+}
+
+.hero p {
+    color: #e8d2a7;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.panel {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px #0000000a;
+}
+
+.panel h2 {
+    border-right: 4px solid #c5a36a;
+    padding-right: 12px;
+}
+
+.description {
+    color: #888;
+    font-size: 14px;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    background: #fafafa;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #c5a36a;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    background: #142536;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+#postBtn {
+    background: #b39359;
+}
+
+#deleteBtn {
+    background: #a63d40;
+}
+
+#message {
+    color: #29844b;
+    font-weight: bold;
+}
+
+#bookingList {
+    white-space: pre-line;
+    line-height: 2.5;
+    color: #555;
+}
+
+footer {
+    background: #142536;
+    color: #d4b478;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .fields {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+}
