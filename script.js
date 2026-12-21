@@ -17,7 +17,6 @@ const bookingList = document.getElementById("bookingList");
 const api = "https://jsonplaceholder.typicode.com/posts";
 
 
-// GET - دریافت رزروها
 
 async function getBookings() {
 
@@ -35,7 +34,7 @@ async function getBookings() {
 }
 
 
-// POST - ثبت رزرو
+
 
 async function createBooking() {
 
@@ -66,7 +65,6 @@ async function createBooking() {
 }
 
 
-// PATCH - تغییر وضعیت رزرو
 
 async function updateBooking() {
 
@@ -96,7 +94,6 @@ async function updateBooking() {
 }
 
 
-// PUT - ویرایش کامل رزرو
 
 async function editBooking() {
 
@@ -129,7 +126,7 @@ async function editBooking() {
 }
 
 
-// DELETE - حذف رزرو
+
 
 async function deleteBooking() {
 
@@ -149,7 +146,7 @@ async function deleteBooking() {
 }
 
 
-// EVENTS
+
 
 getBtn.addEventListener("click", getBookings);
 
